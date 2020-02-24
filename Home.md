@@ -1,0 +1,1 @@
+This wiki is for plugin developers only. Not to be used as user documentation.
