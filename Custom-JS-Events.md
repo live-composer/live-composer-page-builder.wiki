@@ -11,3 +11,15 @@ Usage example (from a third-party plugin):
 
 
 ***
+
+## contentEditableFocusOut
+This event gets dispatched when the contenteditable element loses focus. Useful when you need to save data when element text edited.
+
+Usage example (from a third-party plugin):
+
+	parent.document.addEventListener( 'contentEditableFocusOut', function ( customEvent ) {
+		console.log( "This message appears after contenteditable element loses focus" );
+	});`
+
+
+***
